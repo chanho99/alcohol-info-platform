@@ -14,23 +14,23 @@
 ## 🛠️ Tech Stack
 ### Frontend
 <div>
-  <img alt="Static Badge" src="https://img.shields.io/badge/JavaScript-%23F7DF1E?style=flat-square&logo=javascript&logoColor=white">
-  <img alt="Static Badge" src="https://img.shields.io/badge/HTML5-%23E34F26?style=flat-square&logo=html5&logoColor=white">
-  <img alt="Static Badge" src="https://img.shields.io/badge/CSS-%23663399?style=flat-square&logo=css&logoColor=white">
+  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-%23F7DF1E?style=flat-square&logo=javascript&logoColor=white">
+  <img alt="HTML5" src="https://img.shields.io/badge/HTML5-%23E34F26?style=flat-square&logo=html5&logoColor=white">
+  <img alt="CSS" src="https://img.shields.io/badge/CSS-%23663399?style=flat-square&logo=css&logoColor=white">
 </div>
 <br>
 
 ### Backend
 <div>
-  <img alt="Static Badge" src="https://img.shields.io/badge/Python-%233776AB?style=flat-square&logo=python&logoColor=white">
-  <img alt="Static Badge" src="https://img.shields.io/badge/Django-%23092E20?style=flat-square&logo=Django&logoColor=white">
+  <img alt="Python" src="https://img.shields.io/badge/Python-%233776AB?style=flat-square&logo=python&logoColor=white">
+  <img alt="Django" src="https://img.shields.io/badge/Django-%23092E20?style=flat-square&logo=Django&logoColor=white">
 </div>
 <br><br>
 
 ## ⚒️ Tools
 <div>
-  <img alt="Static Badge" src="https://img.shields.io/badge/GitHub-%23181717?style=flat-square&logo=GitHub&logoColor=white">
-  <img alt="Static Badge" src="https://img.shields.io/badge/VSCode-007ACC.svg?style=flat-square&logo=visual-studio-code&logoColor=white">
+  <img alt="GitHub" src="https://img.shields.io/badge/GitHub-%23181717?style=flat-square&logo=GitHub&logoColor=white">
+  <img alt="VSCode" src="https://img.shields.io/badge/VSCode-007ACC.svg?style=flat-square&logo=visual-studio-code&logoColor=white">
 </div>
 <br><br>
 
