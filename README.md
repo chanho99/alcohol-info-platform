@@ -8,7 +8,7 @@
 - 담당 역할
   - HTML, CSS, JavaScript 기반 웹 UI 구현
   - Django URL 라우팅 및 View 로직 구현
-  - Django Template을 활용한 백엔드 데이터 연동 및 화면 렌더링
+  - Django Template을 활용한 서버 사이드 렌더링 및 동적 페이지 구현
 <br>
 
 ## 🛠️ Tech Stack
