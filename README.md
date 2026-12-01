@@ -1,5 +1,5 @@
 # Alcohol Info Platform
-> 웹 기반의 주류 정보 플랫폼
+> 다양한 주류 정보와 판매처를 한곳에서 찾아볼 수 있는 웹 플랫폼
 <br>
 
 ## 📅 Project Information
